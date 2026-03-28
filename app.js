@@ -30,7 +30,7 @@ app.use('/api/v1/auth', require('./routes/auth'))
 app.use('/api/v1/carts', require('./routes/cart'))
 app.use('/api/v1/upload', require('./routes/upload'))
 
-mongoose.connect('mongodb://localhost:27017/NNPTUD-C4');
+mongoose.connect('mongodb+srv://khanhduylenguyen74_db_user:iIAUjo4Pvt5e2wMm@cluster0.25hvzyf.mongodb.net/?appName=Cluster0');
 mongoose.connection.on('connected', function () {
   console.log("connected");
 })
